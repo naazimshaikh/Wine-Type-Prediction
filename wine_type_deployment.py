@@ -28,7 +28,7 @@ sulphates = st.number_input("Sulphates")
 alcohol = st.number_input("Alcohol")
 quality = st.number_input("Quality")
 
-df = pd.DataFrame(
+df = pd.DataFrame({
     "fixed acidity": [fixed_acidity],
     "volatile acidity": [volatile_acidity],
     "citric acid": [citric_acid],
@@ -40,7 +40,7 @@ df = pd.DataFrame(
     "pH": [pH],
     "sulphates": [sulphates],
     "alcohol": [alcohol],
-    "quality": [quality],
+    "quality": [quality],}
 )
 
 if st.button("Predict wine type"):
